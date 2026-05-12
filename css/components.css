@@ -1,20 +1,22 @@
 .hk-button {
   min-height: 44px;
   border-radius: var(--hk-radius-sm);
-  border: 1px solid var(--hk-color-line);
+  border: 1px solid var(--hk-glass-border);
   padding: 0 14px;
   font-weight: 800;
   cursor: pointer;
+  backdrop-filter: blur(var(--hk-glass-blur));
 }
 
 .hk-button-primary {
-  background: var(--hk-color-accent);
+  background: linear-gradient(135deg, rgba(0, 255, 65, 0.95), rgba(81, 246, 255, 0.78));
   border-color: var(--hk-color-accent);
-  color: #07110b;
+  color: #031008;
+  box-shadow: var(--hk-glow-green);
 }
 
 .hk-button-ghost {
-  background: var(--hk-color-surface);
+  background: var(--hk-glass-bg);
   color: var(--hk-color-ink);
 }
 
@@ -65,10 +67,11 @@
   bottom: calc(100% + 8px);
   z-index: 10;
   width: min(320px, calc(100vw - 48px));
-  border: 1px solid #26312c;
+  border: 1px solid var(--hk-glass-border-strong);
   border-radius: var(--hk-radius-sm);
-  background: #111513;
-  color: #f7f8f3;
+  background: var(--hk-glass-bg-strong);
+  color: var(--hk-color-ink);
+  backdrop-filter: blur(var(--hk-glass-blur));
   padding: 8px 10px;
   font-size: 12px;
   font-weight: 600;
@@ -87,7 +90,7 @@
 
 @media (hover: hover) {
   .hk-info-icon:hover {
-    color: var(--hk-color-ink);
+    color: var(--hk-color-cyan);
   }
 
   .hk-button {

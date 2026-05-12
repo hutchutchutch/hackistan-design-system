@@ -1,23 +1,35 @@
 :root {
-  --hk-color-bg: #f5f5f1;
-  --hk-color-surface: #ffffff;
-  --hk-color-surface-muted: #ecece5;
-  --hk-color-ink: #191b1f;
-  --hk-color-muted: #62686f;
-  --hk-color-line: #d9dbd2;
-  --hk-color-accent: #17a668;
-  --hk-color-accent-strong: #0b6b43;
-  --hk-color-danger: #ba2d2d;
-  --hk-color-focus: #2563eb;
+  --hk-color-bg: #020604;
+  --hk-color-surface: rgba(9, 18, 14, 0.72);
+  --hk-color-surface-muted: rgba(17, 31, 25, 0.82);
+  --hk-color-ink: #effff5;
+  --hk-color-muted: #8ea99b;
+  --hk-color-line: rgba(0, 255, 65, 0.18);
+  --hk-color-accent: #00ff41;
+  --hk-color-accent-strong: #6dff9a;
+  --hk-color-cyan: #51f6ff;
+  --hk-color-violet: #a78bfa;
+  --hk-color-danger: #ff5f6d;
+  --hk-color-focus: #51f6ff;
 
   --hk-color-terminal: #00ff41;
   --hk-color-terminal-soft: #4ade80;
   --hk-color-dark-bg: #000000;
-  --hk-color-dark-surface: #171717;
-  --hk-color-dark-surface-muted: #262626;
-  --hk-color-dark-line: rgba(134, 239, 172, 0.1);
-  --hk-color-dark-text: #ffffff;
-  --hk-color-dark-muted: #a3a3a3;
+  --hk-color-dark-surface: rgba(9, 18, 14, 0.72);
+  --hk-color-dark-surface-muted: rgba(17, 31, 25, 0.82);
+  --hk-color-dark-line: rgba(0, 255, 65, 0.18);
+  --hk-color-dark-text: #effff5;
+  --hk-color-dark-muted: #8ea99b;
+
+  --hk-glass-bg: rgba(9, 18, 14, 0.72);
+  --hk-glass-bg-strong: rgba(8, 15, 13, 0.9);
+  --hk-glass-border: rgba(0, 255, 65, 0.2);
+  --hk-glass-border-strong: rgba(81, 246, 255, 0.28);
+  --hk-glass-highlight: rgba(255, 255, 255, 0.08);
+  --hk-glass-blur: 18px;
+  --hk-glow-green: 0 0 32px rgba(0, 255, 65, 0.12);
+  --hk-glow-cyan: 0 0 28px rgba(81, 246, 255, 0.12);
+  --hk-gradient-field: radial-gradient(circle at 20% 10%, rgba(0, 255, 65, 0.13), transparent 34%), radial-gradient(circle at 88% 18%, rgba(81, 246, 255, 0.12), transparent 30%), linear-gradient(135deg, #020604 0%, #08110d 52%, #020604 100%);
 
   --hk-font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --hk-font-mono: "JetBrains Mono", "SF Mono", Monaco, monospace;
@@ -40,6 +52,6 @@
   --hk-duration-normal: 240ms;
   --hk-ease-out: cubic-bezier(0, 0, 0.2, 1);
 
-  --hk-shadow-popover: 0 10px 24px rgba(0, 0, 0, 0.18);
-  --hk-focus-ring: 3px solid color-mix(in srgb, var(--hk-color-focus) 28%, transparent);
+  --hk-shadow-popover: 0 18px 44px rgba(0, 0, 0, 0.42), var(--hk-glow-green);
+  --hk-focus-ring: 3px solid color-mix(in srgb, var(--hk-color-focus) 34%, transparent);
 }
