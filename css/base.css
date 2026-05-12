@@ -6,6 +6,8 @@ html {
   font-family: var(--hk-font-sans);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
@@ -39,6 +41,13 @@ select:focus,
 textarea:focus {
   outline: var(--hk-focus-ring);
   outline-offset: 1px;
+  box-shadow: var(--hk-focus-shadow);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
 }
 
 ::selection {

@@ -54,4 +54,11 @@
 
   --hk-shadow-popover: 0 18px 44px rgba(0, 0, 0, 0.42), var(--hk-glow-green);
   --hk-focus-ring: 3px solid color-mix(in srgb, var(--hk-color-focus) 34%, transparent);
+  --hk-focus-shadow: 0 0 0 1px rgba(239, 255, 245, 0.82), 0 0 24px rgba(81, 246, 255, 0.22);
+
+  --hk-z-dropdown: 40;
+  --hk-z-sticky: 50;
+  --hk-z-overlay: 80;
+  --hk-z-modal: 90;
+  --hk-z-tooltip: 100;
 }
