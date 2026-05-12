@@ -1,0 +1,17 @@
+{
+  "name": "@hackistan/design-system",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tokens.css": "./css/tokens.css",
+    "./base.css": "./css/base.css",
+    "./components.css": "./css/components.css",
+    "./all.css": "./css/all.css"
+  },
+  "files": [
+    "css",
+    "react",
+    "README.md"
+  ]
+}
